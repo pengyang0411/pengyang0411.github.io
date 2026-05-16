@@ -8,7 +8,7 @@ redirect_from:
   - /about.html
 ---
 
-I am a Ph.D. student from the [Department of Statistics](https://eceweb.rice.edu/) at [Rice University](https://www.rice.edu/). I jointly work with both Dr. [Ying Yuan](https://odin.mdacc.tmc.edu/~yyuan/), Dr. [Ziyi Li](https://ziyili20.github.io/) and Dr. [Liang Li](https://sites.google.com/site/lianglibiostatistician/home).
+I completed my Ph.D. in Statistics in the [Department of Statistics](https://statistics.rice.edu/) at [Rice University](https://www.rice.edu/), where I worked jointly with Dr. [Ying Yuan](https://odin.mdacc.tmc.edu/~yyuan/), Dr. [Ziyi Li](https://ziyili20.github.io/), and Dr. [Liang Li](https://sites.google.com/site/lianglibiostatistician/home). I am currently a Postdoctoral Fellow in the [Department of Biostatistics](https://www.mdanderson.org/research/departments-labs-institutes/departments-divisions/biostatistics.html) at [MD Anderson Cancer Center](https://www.mdanderson.org/), working with Dr. [Ying Yuan](https://odin.mdacc.tmc.edu/~yyuan/) and Dr. [Peter F. Thall](https://odin.mdacc.tmc.edu/~pfthall/).
 
 ## Research Interest
 
