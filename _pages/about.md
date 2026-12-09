@@ -14,10 +14,12 @@ I completed my Ph.D. in Statistics in the [Department of Statistics](https://sta
 
 My research focus is to develop new statistical methods and computational tools for the application of cancer clinical trials and genomic data. My interested areas are:
 
-* Bayesian statistics and hypothesis testing
-* Bayesian adaptive clinical trial design
-* Deconvolution to infer cellular structure in RNAseq data
-* Single-cell RNAseq data analysis
+* Bayesian adaptive clinical trial design, including dose optimization, digital-twin (avatar-driven) designs, and decentralized trials
+* Dynamic borrowing of information from historical and external data
+* Bayesian hypothesis testing and calibration of Bayesian success criteria
+* AI and large language models for clinical trial design
+* Clinical prediction and prognostic models in oncology
+* Deconvolution, single-cell and spatial transcriptomic data analysis
 
 
 

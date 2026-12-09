@@ -1,7 +1,7 @@
 ---
 title: "Institute for Healthcare Delivery Science: Advanced Strategies in Clinical Trials"
 collection: talks
-type: "Talk"
+type: "Invited talk"
 permalink: /talks/2024-09-26-talk-Mount Sinai
 venue: "Icahn School of Medicine at Mount Sinai"
 date: 2024-09-26
