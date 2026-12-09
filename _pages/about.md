@@ -12,14 +12,12 @@ I completed my Ph.D. in Statistics in the [Department of Statistics](https://sta
 
 ## Research Interest
 
-My research focus is to develop new statistical methods and computational tools for the application of cancer clinical trials and genomic data. My interested areas are:
+My research centers on the development of Bayesian methods and computational tools for the design and analysis of complex innovative clinical trials and cancer genomics. My areas of interest are:
 
-* Bayesian adaptive clinical trial design, including dose optimization, digital-twin (avatar-driven) designs, and decentralized trials
+* Bayesian adaptive trial design and dose optimization
 * Dynamic borrowing of information from historical and external data
-* Bayesian hypothesis testing and calibration of Bayesian success criteria
-* AI and large language models for clinical trial design
-* Clinical prediction and prognostic models in oncology
-* Deconvolution, single-cell and spatial transcriptomic data analysis
+* Digital twins and AI-assisted trial design
+* Cancer genomics, biomarker discovery, and clinical prediction modeling
 
 
 
